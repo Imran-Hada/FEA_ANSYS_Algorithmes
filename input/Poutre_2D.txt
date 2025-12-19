@@ -1,0 +1,26 @@
+Poutre 2D
+type d element 
+3
+parametres
+4 2 2 3
+coord de noeuds
+1	0	0
+2	200	0
+3	200	30
+4	0	30
+tab de connectivite
+1	1	2	3	1
+2	1	3	4	2
+pptes
+1	2.0e5	0.3	2 
+2	1.0e5	0.3	2
+CL
+1	1	1	0	0
+4	1	0	0	0
+-9999 
+Sollicitation
+3	0	-100
+-9999
+
+
+
